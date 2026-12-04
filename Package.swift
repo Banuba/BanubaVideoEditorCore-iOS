@@ -2,8 +2,8 @@
 
 import PackageDescription
 
-let banubaUtilsVersion: Version = "1.55.1"
-let banubaLicenseServicingVersion: Version = "1.55.1"
+let banubaUtilsVersion: Version = "1.55.2"
+let banubaLicenseServicingVersion: Version = "1.55.2"
 
 let package = Package(
   name: "BanubaVideoEditorCore",
@@ -39,8 +39,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "BanubaVideoEditorCore",
-      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaVideoEditorCore/1.55.1/BanubaVideoEditorCore-1.55.1.xcframework.zip",
-      checksum: "25a9af70c755dff0f5dac2c184f900b212aae7024394534d2571c3a5f3f261d4"
+      url: "https://nexus.banuba.net/repository/ios-frameworks/ios/frameworks/BanubaVideoEditorCore/1.55.2/BanubaVideoEditorCore-1.55.2.xcframework.zip",
+      checksum: "4a95ff64ef33e3096ed694ca4d82cf0e73c8d9850798ab5549e851c793663b29"
     )
   ]
 )
